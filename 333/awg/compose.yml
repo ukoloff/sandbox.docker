@@ -54,6 +54,7 @@ services:
     command:
       - 10.164.200.0/24
       - 10.160.204.0/22
+      - 10.160.4.87/30  # Tessa
     stop_signal: SIGKILL
 
   server:
