@@ -30,6 +30,8 @@ services:
         - ya.ru
     post_start:
       - command: /scripts/awg-monitor.sh
+    labels:
+      dev.dozzle.icon: wireguard
 
   tweedledum:
     image: alpine/curl
@@ -52,6 +54,7 @@ services:
     command:
       - 10.164.200.0/24
       - 10.160.204.0/22
+      - 10.160.4.87/30  # Tessa
     stop_signal: SIGKILL
 
   server:
@@ -84,6 +87,8 @@ services:
       options:
         max-size: 10m
         max-file: 3
+    labels:
+      dev.dozzle.icon: wireguard
 
 volumes:
   etc:
