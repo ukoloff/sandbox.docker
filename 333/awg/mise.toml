@@ -1,0 +1,5 @@
+[tasks.backup]
+run = [
+  "docker compose cp client:/etc/amnezia/. ./backup/client/.",
+  "docker compose cp server:/etc/amnezia/. ./backup/server/."
+]
