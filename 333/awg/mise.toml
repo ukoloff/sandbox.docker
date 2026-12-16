@@ -3,3 +3,15 @@ run = [
   "docker compose cp client:/etc/amnezia/. ./backup/client/.",
   "docker compose cp server:/etc/amnezia/. ./backup/server/."
 ]
+
+[tasks.create]
+run = [
+  "docker compose create",
+  "docker compose cp ./etc tweedledee:/tmp/."
+]
+
+[tasks.restore]
+run = [
+  "docker compose cp ./backup/client/. tweedledee:/tmp/etc/amnezia/.",
+  "docker compose cp ./backup/server/. server:/etc/amnezia/."
+]

@@ -55,6 +55,10 @@ Make sure `PostUp\Down` scripts added.
 docker compose create
 docker compose cp ./etc tweedledee:/tmp/.
 ```
+or just
+```sh
+mise run create
+```
 
 ## .env
 ```
