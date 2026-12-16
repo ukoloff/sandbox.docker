@@ -1,0 +1,11 @@
+[tasks.backup]
+run = [
+  "docker compose cp bot:/app/safety.db ./backup/",
+  "docker compose cp bot:/app/uploads/. ./backup/uploads/."
+]
+
+[tasks.create]
+run = "docker compose create"
+
+[tasks.restore]
+run = "docker compose cp ./backup/. bot:/app/."
