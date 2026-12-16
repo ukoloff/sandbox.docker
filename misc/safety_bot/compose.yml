@@ -1,3 +1,5 @@
+name: safety_bot
+
 services:
   bot:
     build:
