@@ -3,6 +3,7 @@ group "default" {
 }
 
 target "js" {
+  platforms = ["linux/amd64", "linux/arm64"]
   tags = flatten(
     [for reg in ["", "ghcr.io/"] :
       [for date in ["", formatdate("-YYYY.MM", timestamp())] :
