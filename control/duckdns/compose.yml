@@ -1,0 +1,14 @@
+name: DuckDNS
+
+services:
+  upd:
+    image: alpine
+    volumes:
+      - script:/script
+    network_mode: host
+    command:
+      - sleep
+      - infinity
+
+volumes:
+  script:
