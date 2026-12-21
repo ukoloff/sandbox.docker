@@ -3,6 +3,7 @@ name: DuckDNS
 services:
   upd:
     image: alpine
+    restart: unless-stopped
     volumes:
       - script:/script
     network_mode: host
