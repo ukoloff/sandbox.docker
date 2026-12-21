@@ -10,6 +10,7 @@ services:
       - sh
       - start.sh
     working_dir: /script
+    env_file: .env
     pre_start:
       - command:
           - wget
