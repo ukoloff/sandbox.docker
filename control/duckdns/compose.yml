@@ -6,6 +6,7 @@ services:
     volumes:
       - script:/script
     network_mode: host
+    init: true
     command:
       - sh
       - start.sh
