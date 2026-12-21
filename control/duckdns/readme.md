@@ -1,0 +1,3 @@
+# DuckDNS
+
+Update DuckDNS IP
