@@ -14,6 +14,8 @@ services:
       - command:
           - wget
           - https://raw.githubusercontent.com/ukoloff/sandbox.docker/refs/heads/duckdns/control/duckdns/start.sh
+          - -O
+          - start.sh
 
 volumes:
   script:
