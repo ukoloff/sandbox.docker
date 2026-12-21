@@ -7,8 +7,13 @@ services:
       - script:/script
     network_mode: host
     command:
-      - sleep
-      - infinity
+      - sh
+      - start.sh
+    working_dir: /script
+    pre_start:
+      - command:
+          - wget
+          - https://raw.githubusercontent.com/ukoloff/sandbox.docker/refs/heads/duckdns/control/duckdns/start.sh
 
 volumes:
   script:
